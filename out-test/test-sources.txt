@@ -1,0 +1,2 @@
+D:\CPU-Scheduling-Simulator\test\com\cpuschsim\GuiAutomationTestSuite.java
+D:\CPU-Scheduling-Simulator\test\com\cpuschsim\SchedulerTestSuite.java
